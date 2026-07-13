@@ -47,6 +47,6 @@ class Restaurante:
     # Busca un cliente por su ID en la lista de clientes del restaurante.
     def buscar_cliente(self, id_cliente: str):
         for cliente in self.clientes:
-            if cliente.id == id_cliente:
+            if cliente.id_cliente == id_cliente:
                 return cliente
         return None
